@@ -19,10 +19,9 @@ I enjoy cleaning data, analyzing trends, and creating meaningful dashboards that
 ### **Programming & Querying**
 - Python (Pandas, NumPy, Matplotlib, Seaborn)
 - SQL (MySQL, Query Optimization)
-- R (Basics)
+- java 
 
 ### **Data Tools**
-- Power BI  
 - Excel (Pivot Tables, VLOOKUP, Dashboards)  
 - Google Sheets  
 
@@ -85,7 +84,6 @@ I enjoy cleaning data, analyzing trends, and creating meaningful dashboards that
 ## 📈 Tools I Use  
 - Python  
 - MySQL  
-- Power BI  
 - Excel  
 - Jupyter Notebook  
 - Git & GitHub  
