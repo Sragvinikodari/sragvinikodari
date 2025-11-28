@@ -9,7 +9,7 @@
 ---
 
 ## 🚀 About Me  
-I am an aspiring **Data Analyst** with strong foundations in **Python, SQL, Excel, Data Visualization, Machine Learning, and Statistics**.  
+I am an aspiring **Data Analyst** with strong foundations in ** Java,Python, SQL, Excel, Data Visualization, Machine Learning, and Statistics**.  
 I enjoy cleaning data, analyzing trends, and creating meaningful dashboards that help businesses make data-driven decisions.
 
 ---
